@@ -12,3 +12,5 @@ The case consists of a briefing memo (which follows the format introduced in the
 <p class="muted small">The teaching package is a large download hosted at MIT.</p>
 
 The agriculture and air pollution in Punjab case was put together with the assistance of [Poushali Maji](https://idss.mit.edu/staff/poushali-maji/) (MIT).
+
+For more information on the case, see P. Maji and N. E. Selin (2024), “[A Systems Analysis of Sustainability Impacts of Agricultural Policies in India](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023EF003667),” *Earth’s Future*, 12, e2023EF003667.

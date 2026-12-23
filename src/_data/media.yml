@@ -1,6 +1,18 @@
 # News and media coverage shown on the News page (newest first). Add new items at the top.
 # url = where the card links; image is optional.
 
+- title: "New publication: Irrigation and Agriculture in the Indus Basin in PNAS"
+  date: "2024-04-22"
+  url: "https://www.pnas.org/doi/full/10.1073/pnas.2215682121"
+  image: "/assets/images/resources/case-study-irrigation-and-agriculture.png"
+  text: "“Evolution of System Connectivity to Support Food Production in the Indus Basin in Pakistan” by Afreen Siddiqi, James L. Wescoat Jr., and Noelle Selin applies the HTE framework to food production in the Indus River basin. Now published in *PNAS*. Open access."
+
+- title: "New publication: Agriculture and Air Pollution in Punjab in Earth’s Future"
+  date: "2024-01-29"
+  url: "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023EF003667"
+  image: "/assets/images/resources/case-study-agriculture-and-air.jpg"
+  text: "“A Systems Analysis of Sustainability Impacts of Agricultural Policies in India” by Poushali Maji and Noelle Selin applies the HTE framework to the rice-wheat cropping system of Punjab, India. Now published in *Earth’s Future*. Open access."
+
 - title: "New publication: Sustainability and Mercury in One Earth"
   date: "2022-11-18"
   url: "https://www.cell.com/one-earth/fulltext/S2590-3322(22)00479-1"
@@ -15,6 +27,7 @@
 
 - title: "Pollutants and Sustainability Governance featured by Technical University of Munich"
   date: "2021-06-24"
+  url: "https://www.ias.tum.de/en/ias/news-events-insights/annual-report-2020/in-focus-pollutants-and-sustainability-governance/"
   image: "/assets/images/news/pollutants-and-sustainability.png"
   text: "The Technical University of Munich’s Institute for Advanced Study has featured our work on Mercury Stories and our further collaborations with TUM in a new publication, “Pollutants and Sustainability Governance.”"
 

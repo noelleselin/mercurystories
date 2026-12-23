@@ -12,3 +12,5 @@ The case consists of a briefing memo (which follows the format introduced in the
 <p class="muted small">The teaching package is a large download hosted at MIT.</p>
 
 The irrigation and agriculture case was put together by [Afreen Siddiqi](https://aeroastro.mit.edu/about/people/afreen-siddiqi) (MIT).
+
+For more information on the case, see A. Siddiqi, J. L. Wescoat Jr., and N. E. Selin (2024), “[Evolution of System Connectivity to Support Food Production in the Indus Basin in Pakistan](https://www.pnas.org/doi/full/10.1073/pnas.2215682121),” *Proceedings of the National Academy of Sciences*, 121(18), e2215682121.
