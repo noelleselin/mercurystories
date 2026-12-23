@@ -59,4 +59,3 @@ sections:
 # Footer
 footer_links:
   - { label: Accessibility, url: "https://accessibility.mit.edu" }
-  - { label: Mastodon, url: "https://mastodon.mit.edu/@noelleselin" }
