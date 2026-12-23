@@ -1,0 +1,14 @@
+---
+layout: layouts/base.njk
+---
+<article class="wrap post">
+  <a class="back" href="/stories/">← All stories</a>
+  <p class="eyebrow"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>{% if author %} · {{ author }}{% endif %}</p>
+  <h1>{{ title }}</h1>
+  <div class="prose">{{ content | safe }}</div>
+  {% set i = 0 %}{% for s in collections.storiesSorted %}{% if s.url == page.url %}{% set i = loop.index0 %}{% endif %}{% endfor %}
+  <nav class="pager" aria-label="More stories">
+    {% if i > 0 %}{% set p = collections.storiesSorted[i - 1] %}<a href="{{ p.url }}"><small>← Previous</small>{{ p.data.title }}</a>{% else %}<span></span>{% endif %}
+    {% if i < collections.storiesSorted.length - 1 %}{% set n = collections.storiesSorted[i + 1] %}<a class="next" href="{{ n.url }}"><small>Next →</small>{{ n.data.title }}</a>{% endif %}
+  </nav>
+</article>

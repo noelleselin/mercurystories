@@ -1,0 +1,10 @@
+---
+layout: layouts/base.njk
+---
+<article class="wrap post">
+  <a class="back" href="/news/#events">← News and events</a>
+  <p class="eyebrow"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
+  <h1>{{ title }}</h1>
+  {% if image %}<img class="event-image" src="{{ image }}" alt="">{% endif %}
+  <div class="prose">{{ content | safe }}</div>
+</article>

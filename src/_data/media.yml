@@ -1,0 +1,43 @@
+# News and media coverage shown on the News page (newest first). Add new items at the top.
+# url = where the card links; image is optional.
+
+- title: "New publication: Sustainability and Mercury in One Earth"
+  date: "2022-11-18"
+  url: "https://www.cell.com/one-earth/fulltext/S2590-3322(22)00479-1"
+  image: "/assets/images/news/new-publication-sustainability-and.jpg"
+  text: "“From Stockholm to Minamata and beyond: Governing mercury pollution for a more sustainable future” is now published in *One Earth*. Open access."
+
+- title: "New Publication: HTE Framework in Sustainability Science"
+  date: "2022-09-12"
+  url: "https://doi.org/10.1007/s11625-022-01177-0"
+  image: "/assets/images/news/new-publication-hte-framework-in.png"
+  text: "The HTE framework is further described and extended in a new journal article in *Sustainability Science*. Open access."
+
+- title: "Pollutants and Sustainability Governance featured by Technical University of Munich"
+  date: "2021-06-24"
+  image: "/assets/images/news/pollutants-and-sustainability.png"
+  text: "The Technical University of Munich’s Institute for Advanced Study has featured our work on Mercury Stories and our further collaborations with TUM in a new publication, “Pollutants and Sustainability Governance.”"
+
+- title: "Five Books features Best Books on the Periodic Table"
+  date: "2021-06-24"
+  url: "https://fivebooks.com/best-books/the-periodic-table-of-the-elements-henrik-selin-noelle-eckley-selin/"
+  image: "/assets/images/news/five-books-features-best-books-on-the.png"
+  text: "Noelle and Henrik were interviewed by Five Books about their recommendations for best books on the periodic table. "
+
+- title: "Bringing Down Mercury"
+  date: "2020-11-12"
+  url: "https://spectrum.mit.edu/fall-2020/bringing-down-mercury/"
+  image: "/assets/images/news/bringing-down-mercury.jpg"
+  text: "Feature in MIT Spectrum, Fall 2020"
+
+- title: "Mercury Stories on The Sweaty Penguin podcast"
+  date: "2020-09-25"
+  url: "https://thesweatypenguin.com/podcast/19-mercury/"
+  image: "/assets/images/news/mercury-stories-on-the-sweaty-penguin.jpg"
+  text: "Listen to Noelle talk about mercury, mercury policy, and the book on the Sweaty Penguin podcast."
+
+- title: "More about Noelle's research"
+  date: "2020-08-06"
+  url: "http://news.mit.edu/2017/faculty-profile-noelle-selin-1023"
+  image: "/assets/images/news/more-about-noelle-s-research.png"
+  text: "Learn more about Noelle’s research from a 2017 MIT News profile."

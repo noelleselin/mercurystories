@@ -1,0 +1,16 @@
+---
+layout: layouts/base.njk
+title: Stories
+permalink: /stories/
+---
+<section class="page-head"><div class="wrap"><h1>Mercury: The Stories Behind the Stories</h1><p class="lede">Follow us here for some of the background behind each chapter, stories that didn’t make it into the book, and some musical accompaniments.</p></div></section>
+<div class="wrap">
+  <div class="cards three section-tight">
+    {% for s in collections.storiesSorted %}
+    <a class="card" href="{{ s.url }}">
+      {% if s.data.image %}<img src="{{ s.data.image }}" alt="" loading="lazy">{% endif %}
+      <div class="card-body"><span class="eyebrow">{% if s.data.chapter %}Chapter {{ s.data.chapter }}{% else %}Introduction{% endif %}</span><h2>{{ s.data.title | replace(r/^Chapter \d+: /, "") }}</h2><p>{{ s.content | excerpt(150) }}</p></div>
+    </a>
+    {% endfor %}
+  </div>
+</div>

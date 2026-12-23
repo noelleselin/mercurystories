@@ -1,0 +1,7 @@
+node_modules/
+_site/
+.DS_Store
+# Too large for GitHub; linked from web.mit.edu instead
+src/files/SingleUsePlasticsModule_20200827.zip
+src/files/AgAirPollPunjab_module.zip
+src/files/FinalIndusFiles.zip

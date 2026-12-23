@@ -1,0 +1,17 @@
+# Videos shown under 'Presentations and Videos' on the Resources page.
+# youtube = the video ID (the part after youtu.be/ or watch?v=).
+
+- title: "MIT Faculty Forum Online: Noelle Selin"
+  youtube: "vQ328DJb1Jc"
+  image: "/assets/images/resources/video-vQ328DJb1Jc.jpg"
+  text: "View presentation from MIT Faculty Forum with Noelle Selin, from December 10, 2020."
+
+- title: "Lecture Series “Innovation Pathways to Sustainability”: Prof. Noelle E. Selin"
+  youtube: "9Y09HSCHB2U"
+  image: "/assets/images/resources/video-9Y09HSCHB2U.png"
+  text: "Lecture Series “Innovation Pathways to Sustainability” at University of Bonn, September 2020"
+
+- title: "Mercury Stories: Book Launch with Henrik Selin (GDP Center, Boston University)"
+  youtube: "ntP1d4cx9oA"
+  image: "/assets/images/resources/video-ntP1d4cx9oA.jpg"
+  text: "Book launch at Boston University’s GDP Center, November 10, 2020"

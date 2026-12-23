@@ -1,0 +1,17 @@
+{
+  "name": "mercurystories-website",
+  "version": "1.0.0",
+  "description": "Mercury Stories book website (Eleventy)",
+  "scripts": {
+    "fetch-assets": "node scripts/fetch-assets.mjs",
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "js-yaml": "^4.1.0",
+    "markdown-it": "^14.1.0"
+  },
+  "private": true,
+  "type": "module"
+}

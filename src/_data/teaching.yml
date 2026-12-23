@@ -1,0 +1,31 @@
+# Cards shown under 'Research and Teaching Resources' on the Resources page.
+
+- title: "HTE Framework journal article in Sustainability Science"
+  url: "https://doi.org/10.1007/s11625-022-01177-0"
+  image: "/assets/images/resources/hte-framework-journal-article-in.png"
+  text: "The HTE framework is now published in a journal article (open access): Selin, H., Selin, N.E. The human–technical–environmental systems framework for sustainability analysis. *Sustainability Science* (2022)."
+
+- title: "Apply the Framework: Instructions to create your own matrices and diagrams"
+  url: "/hte-framework/"
+  image: "/assets/images/resources/apply-the-framework-instructions-to.png"
+  text: "Read more about how to apply the HTE framework, and get fill-in matrix pdfs and link to an online tool to create your own pathway diagrams"
+
+- title: "The Mercury Game"
+  url: "/the-mercury-game/"
+  image: "/assets/images/resources/the-mercury-game.png"
+  text: "Play “The Mercury Game,” a role-playing negotiation simulation for 8-11 players that helps participants learn about the role of science in international environmental negotiations."
+
+- title: "Case Study: Single-use plastics"
+  url: "/singleuse-plastics/"
+  image: "/assets/images/resources/case-study-single-use-plastics.jpg"
+  text: "Are you interested in seeing how the HTE framework can be applied to another case study? See the briefing note and teaching package on single-use plastics."
+
+- title: "Case Study: Agriculture and Air Pollution in Punjab"
+  url: "/ag-and-air-pollution-in-punjab/"
+  image: "/assets/images/resources/case-study-agriculture-and-air.jpg"
+  text: "An example of the HTE framework applied to another case study: a briefing note and teaching package on agriculture and air pollution in Punjab, India."
+
+- title: "Case Study: Irrigation and Agriculture in the Indus Basin"
+  url: "/irrigation-in-the-indus/"
+  image: "/assets/images/resources/case-study-irrigation-and-agriculture.png"
+  text: "This case study uses the HTE framework to examine sustainability challenges involving irrigation and agriculture in the Indus basin of Pakistan. It was prepared by Afreen Siddiqi (MIT). The case includes a briefing paper and video lecture/presentation."

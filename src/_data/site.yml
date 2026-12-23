@@ -1,0 +1,62 @@
+# Site-wide settings. Edit text here; it updates every page.
+title: Mercury Stories
+tagline: Understanding Sustainability through a Volatile Element
+url: https://www.mercurystories.org
+description: >-
+  Mercury Stories (MIT Press, 2020) by Henrik Selin and Noelle Eckley Selin: an interdisciplinary
+  analysis of human interactions with mercury through history that sheds light on efforts to
+  promote and achieve sustainability.
+buy_url: https://mitpress.mit.edu/books/mercury-stories
+open_access_url: https://direct.mit.edu/books/oa-monograph/4968/Mercury-StoriesUnderstanding-Sustainability
+contact_email: mercurystories@mit.edu
+
+# Top navigation (order matters)
+nav:
+  - { label: About the Authors, url: /about-authors/ }
+  - { label: Sample Chapters, url: /sample-chapters/ }
+  - { label: Stories, url: /stories/ }
+  - { label: Resources, url: /resources/ }
+  - { label: News/Events, url: /news/ }
+
+# Home page
+hero:
+  image: /assets/images/site/hero.jpg
+  heading: >-
+    An interdisciplinary analysis of human interactions with mercury through history that
+    sheds light on efforts to promote and achieve sustainability.
+  text: >-
+    In *Mercury Stories*, Henrik Selin and Noelle Eckley Selin examine sustainability through
+    analyzing human interactions with mercury over thousands of years. They explore how people
+    have made beneficial use of this volatile element, how they have been harmed by its toxic
+    properties, and how they have tried to protect themselves and the environment from its
+    damaging effects. Taking a systems approach, they develop and apply an analytical framework
+    — the Human-Technical-Environmental (HTE) framework — and a matrix-based approach that can
+    inform other efforts to evaluate and promote sustainability.
+
+# The four cards on the home page
+sections:
+  - title: About the Authors
+    url: /about-authors/
+    image: /assets/images/site/home-authors.jpg
+    alt: Noelle and Henrik at the Almadén mercury mine in January 2020
+    text: Henrik Selin and Noelle Eckley Selin have been studying mercury, separately and together, for nearly two decades
+  - title: The Stories
+    url: /stories/
+    image: /assets/images/site/home-stories.jpg
+    alt: A cinnabar rock
+    text: Find out more about the stories in the book, and the stories behind the stories
+  - title: Presentations and Resources
+    url: /resources/
+    image: /assets/images/site/home-resources.jpg
+    alt: Mercury Stories book cover (MIT Press)
+    text: See more about the book, and download materials that can be used for research and teaching
+  - title: News and Events
+    url: /news/
+    image: /assets/images/site/home-news.jpg
+    alt: Palais des Nations, Geneva
+    text: Interviews, press, and upcoming events for Mercury Stories
+
+# Footer
+footer_links:
+  - { label: Accessibility, url: "https://accessibility.mit.edu" }
+  - { label: Mastodon, url: "https://mastodon.mit.edu/@noelleselin" }

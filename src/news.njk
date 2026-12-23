@@ -1,0 +1,29 @@
+---
+layout: layouts/base.njk
+title: News and Events
+permalink: /news/
+---
+<section class="page-head"><div class="wrap"><h1>News and Events</h1><p class="lede">Interviews, press, and events for <em>Mercury Stories</em>.</p></div></section>
+<div class="wrap section-tight">
+  <h2 class="group-heading">News and Media Coverage</h2>
+  <div class="cards three">
+    {% for m in media %}
+    <{% if m.url %}a href="{{ m.url }}"{% else %}div{% endif %} class="card">
+      {% if m.image %}<img src="{{ m.image }}" alt="" loading="lazy">{% endif %}
+      <div class="card-body"><time class="eyebrow">{{ m.date | readableDate }}</time><h2>{{ m.title }}</h2><p>{{ m.text | md | safe }}</p></div>
+    </{% if m.url %}a{% else %}div{% endif %}>
+    {% endfor %}
+  </div>
+
+  <h2 class="group-heading" id="events">Upcoming Events</h2>
+  {% if collections.upcomingEvents.length %}
+  <ul class="event-list">
+    {% for e in collections.upcomingEvents %}<li><time>{{ e.date | readableDate }}</time><a href="{{ e.url }}">{{ e.data.title }}</a></li>{% endfor %}
+  </ul>
+  {% else %}<p class="muted">No upcoming events right now — check back soon.</p>{% endif %}
+
+  <h2 class="group-heading" id="past-events">Past Events</h2>
+  <ul class="event-list">
+    {% for e in collections.pastEvents %}<li><time>{{ e.date | readableDate }}</time><a href="{{ e.url }}">{{ e.data.title }}</a></li>{% endfor %}
+  </ul>
+</div>

@@ -1,0 +1,27 @@
+---
+layout: layouts/base.njk
+title: Resources
+permalink: /resources/
+---
+<section class="page-head"><div class="wrap"><h1>Presentations and Resources</h1><p class="lede">Talks about the book, and materials that can be used for research and teaching.</p></div></section>
+<div class="wrap section-tight">
+  <h2 class="group-heading">Presentations and Videos</h2>
+  <div class="cards three">
+    {% for v in presentations %}
+    <a class="card" href="https://www.youtube.com/watch?v={{ v.youtube }}">
+      {% if v.image %}<img src="{{ v.image }}" alt="" loading="lazy">{% endif %}
+      <div class="card-body"><span class="eyebrow">Video</span><h2>{{ v.title }}</h2><p>{{ v.text }}</p></div>
+    </a>
+    {% endfor %}
+  </div>
+
+  <h2 class="group-heading" id="teaching">Research and Teaching Resources</h2>
+  <div class="cards three">
+    {% for t in teaching %}
+    <a class="card" href="{{ t.url }}">
+      {% if t.image %}<img src="{{ t.image }}" alt="" loading="lazy">{% endif %}
+      <div class="card-body"><h2>{{ t.title }}</h2><p>{{ t.text | md | safe }}</p></div>
+    </a>
+    {% endfor %}
+  </div>
+</div>
