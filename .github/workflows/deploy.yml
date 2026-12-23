@@ -22,7 +22,11 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run fetch-assets   # no-op once images and files are committed
-      - run: npm run build
+      # Works out the site's address: "/mercurystories/" at noelleselin.github.io/mercurystories,
+      # or "/" once the custom domain www.mercurystories.org is set in Settings → Pages.
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: npx eleventy --pathprefix="${{ steps.pages.outputs.base_path }}/"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
